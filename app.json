@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Hypertrophy Max",
+    "slug": "gurays-hypertrophy-max",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0D10",
+    "android": {
+      "package": "com.aliislamgeyik.hypertrophymax",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D10"
+      },
+      "permissions": [
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#22C55E"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
